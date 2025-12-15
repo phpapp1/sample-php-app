@@ -1,0 +1,8 @@
+{
+    "name": "sample/laravel-sample",
+    "description": "Sample Laravel Project",
+    "type": "project",
+    "require": {
+        "php": "^8.0"
+    }
+}
